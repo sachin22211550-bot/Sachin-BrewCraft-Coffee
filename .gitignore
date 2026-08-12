@@ -1,0 +1,9 @@
+.DS_Store
+.env
+wp-config.php
+*.sql
+*.zip
+node_modules/
+vendor/
+.idea/
+.vscode/

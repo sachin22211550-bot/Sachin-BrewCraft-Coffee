@@ -1,0 +1,6 @@
+User-agent: *
+Disallow:
+
+# Replace YOUR-DOMAIN.com only if this static file is copied to the web root.
+# In WordPress, the theme's robots_txt filter dynamically outputs the correct site URL.
+Sitemap: https://YOUR-DOMAIN.com/wp-sitemap.xml
